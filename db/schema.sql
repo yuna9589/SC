@@ -45,10 +45,10 @@ CREATE TABLE attachments (
 );
 
 INSERT INTO users(email,password_hash,name,role)
-VALUES
-('admin@school.test', MD5('admin1234'), '관리자', 'ADMIN'),
-('student1@school.test', MD5('student1234'), '학생1', 'USER'),
-('student2@school.test', MD5('student1234'), '학생2', 'USER');
+VALUES -- R11-6
+('admin@school.test', '$2b$12$MmqHpaUSBkUq22xW/YfW4.VjaTZ4MwgDV8ecGakA9fDcy0uCs.1OK', '관리자', 'ADMIN'),
+('student1@school.test', '$2b$12$K4vs.GjRj6xPZBEJmo5oLe92ng5TG1TA5FEADCrYcR2tK1DSzZ5Eq', '학생1', 'USER'),
+('student2@school.test', '$2b$12$vq9.mCyeFJOknyx284C6/OJotHvozUBmmjbrRosaoOE4V.7s5pJFy', '학생2', 'USER');
 
 INSERT INTO posts(user_id,title,content)
 VALUES
